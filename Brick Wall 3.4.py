@@ -35,7 +35,4 @@ for row in range(10):
     for col in range(9):
         color = random.choice(brick_colors)
         draw_brick(x, y, brick_width, brick_height, color)
-        x = x + brick_width + mortar
-
-    x = start_x
-    y = y - brick_height - mortar
+       
